@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-28T12:58:58.525623+00:00",
+  "collected_at": "2026-11-28T20:50:08.325042+00:00",
   "source": "AISstream.io",
   "region": "Baltimore / Chesapeake Bay",
   "bbox": [
@@ -12,18 +12,84 @@
       -75.8
     ]
   ],
-  "vessel_count": 1,
+  "vessel_count": 7,
   "vessels": [
     {
-      "mmsi": 367139510,
-      "name": "APRIL MORAN",
-      "lat": 39.25663,
-      "lon": -76.55636333333334,
-      "speed": 7.8,
-      "course": 28.6,
+      "mmsi": 303994000,
+      "name": "CAPE WRATH",
+      "lat": 39.261995,
+      "lon": -76.60134166666667,
+      "speed": 0,
+      "course": 183.5,
       "heading": 511,
       "ship_type": null,
-      "timestamp": "2026-11-28T12:58:54.448268+00:00"
+      "timestamp": "2026-11-28T20:49:51.344803+00:00"
+    },
+    {
+      "mmsi": 477722600,
+      "name": "CSSC LE HAVRE",
+      "lat": 39.238081666666666,
+      "lon": -76.55033499999999,
+      "speed": 6.3,
+      "course": 319.9,
+      "heading": 317,
+      "ship_type": null,
+      "timestamp": "2026-11-28T20:49:51.690107+00:00"
+    },
+    {
+      "mmsi": 212452000,
+      "name": "KYPROS SKY",
+      "lat": 37.24050833333333,
+      "lon": -76.09550833333333,
+      "speed": 0.1,
+      "course": 169.7,
+      "heading": 268,
+      "ship_type": null,
+      "timestamp": "2026-11-28T20:49:54.424392+00:00"
+    },
+    {
+      "mmsi": 368357430,
+      "name": "WINDEA RANGER",
+      "lat": 36.913734999999996,
+      "lon": -76.338665,
+      "speed": 8.2,
+      "course": 1.2,
+      "heading": 3,
+      "ship_type": null,
+      "timestamp": "2026-11-28T20:49:55.196231+00:00"
+    },
+    {
+      "mmsi": 368185620,
+      "name": "FELLS POINT",
+      "lat": 39.255766666666666,
+      "lon": -76.53495500000001,
+      "speed": 0,
+      "course": 155.6,
+      "heading": 511,
+      "ship_type": null,
+      "timestamp": "2026-11-28T20:49:57.845456+00:00"
+    },
+    {
+      "mmsi": 352586000,
+      "name": "YM OPUS",
+      "lat": 39.22276333333333,
+      "lon": -76.57735,
+      "speed": 0,
+      "course": 276.3,
+      "heading": 271,
+      "ship_type": null,
+      "timestamp": "2026-11-28T20:49:58.186699+00:00"
+    },
+    {
+      "mmsi": 367165130,
+      "name": "NORTHSTAR INTEGRITY",
+      "lat": 39.442903333333334,
+      "lon": -75.994115,
+      "speed": 0.8,
+      "course": 247.2,
+      "heading": 102,
+      "ship_type": null,
+      "timestamp": "2026-11-28T20:50:01.543257+00:00"
     }
   ]
 }
