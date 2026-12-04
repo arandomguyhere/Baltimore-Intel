@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-04T16:25:21.678223+00:00",
+  "collected_at": "2026-12-04T23:26:13.282987+00:00",
   "source": "AISstream.io",
   "region": "Baltimore / Chesapeake Bay",
   "bbox": [
@@ -12,6 +12,40 @@
       -75.8
     ]
   ],
-  "vessel_count": 0,
-  "vessels": []
+  "vessel_count": 3,
+  "vessels": [
+    {
+      "mmsi": 368312320,
+      "name": "JANE MCALLISTER",
+      "lat": 36.85784666666667,
+      "lon": -76.31006166666666,
+      "speed": 0,
+      "course": 315,
+      "heading": 41,
+      "ship_type": null,
+      "timestamp": "2026-12-04T23:25:58.789175+00:00"
+    },
+    {
+      "mmsi": 368093970,
+      "name": "MR. PAUL MUTTA",
+      "lat": 38.67808333333333,
+      "lon": -76.44136333333333,
+      "speed": 5.9,
+      "course": 175.5,
+      "heading": 173,
+      "ship_type": null,
+      "timestamp": "2026-12-04T23:26:02.032655+00:00"
+    },
+    {
+      "mmsi": 367367390,
+      "name": "DIAMOND COAST",
+      "lat": 39.24484666666667,
+      "lon": -76.554465,
+      "speed": 0.1,
+      "course": 143.2,
+      "heading": 86,
+      "ship_type": null,
+      "timestamp": "2026-12-04T23:26:11.125326+00:00"
+    }
+  ]
 }
