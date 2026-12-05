@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-04T23:26:13.282987+00:00",
+  "collected_at": "2026-12-05T04:37:06.596103+00:00",
   "source": "AISstream.io",
   "region": "Baltimore / Chesapeake Bay",
   "bbox": [
@@ -12,40 +12,51 @@
       -75.8
     ]
   ],
-  "vessel_count": 3,
+  "vessel_count": 4,
   "vessels": [
     {
-      "mmsi": 368312320,
-      "name": "JANE MCALLISTER",
-      "lat": 36.85784666666667,
-      "lon": -76.31006166666666,
-      "speed": 0,
-      "course": 315,
-      "heading": 41,
+      "mmsi": 366962220,
+      "name": "BART L.",
+      "lat": 39.37315,
+      "lon": -76.12051833333334,
+      "speed": 4.9,
+      "course": 57.3,
+      "heading": 62,
       "ship_type": null,
-      "timestamp": "2026-12-04T23:25:58.789175+00:00"
+      "timestamp": "2026-12-05T04:36:54.490499+00:00"
     },
     {
-      "mmsi": 368093970,
-      "name": "MR. PAUL MUTTA",
-      "lat": 38.67808333333333,
-      "lon": -76.44136333333333,
-      "speed": 5.9,
-      "course": 175.5,
-      "heading": 173,
-      "ship_type": null,
-      "timestamp": "2026-12-04T23:26:02.032655+00:00"
-    },
-    {
-      "mmsi": 367367390,
-      "name": "DIAMOND COAST",
-      "lat": 39.24484666666667,
-      "lon": -76.554465,
+      "mmsi": 367149890,
+      "name": "IONA MCALLISTER",
+      "lat": 39.3187,
+      "lon": -76.21213333333334,
       "speed": 0.1,
-      "course": 143.2,
-      "heading": 86,
+      "course": 343.9,
+      "heading": 46,
       "ship_type": null,
-      "timestamp": "2026-12-04T23:26:11.125326+00:00"
+      "timestamp": "2026-12-05T04:36:56.120398+00:00"
+    },
+    {
+      "mmsi": 538010283,
+      "name": "ATLANTIC ACTION II",
+      "lat": 38.95212,
+      "lon": -76.40724,
+      "speed": 0,
+      "course": 107.2,
+      "heading": 171,
+      "ship_type": null,
+      "timestamp": "2026-12-05T04:36:56.180252+00:00"
+    },
+    {
+      "mmsi": 369970481,
+      "name": "YP707",
+      "lat": 38.98401666666667,
+      "lon": -76.46723333333333,
+      "speed": 0,
+      "course": 320,
+      "heading": 350,
+      "ship_type": null,
+      "timestamp": "2026-12-05T04:37:05.305915+00:00"
     }
   ]
 }
