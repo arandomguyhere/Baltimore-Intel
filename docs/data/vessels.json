@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-05T13:47:03.496253+00:00",
+  "collected_at": "2026-12-05T21:43:05.730443+00:00",
   "source": "AISstream.io",
   "region": "Baltimore / Chesapeake Bay",
   "bbox": [
@@ -12,62 +12,40 @@
       -75.8
     ]
   ],
-  "vessel_count": 5,
+  "vessel_count": 3,
   "vessels": [
     {
-      "mmsi": 367766220,
-      "name": "DALE PYATT",
-      "lat": 39.20786333333333,
-      "lon": -76.48428666666668,
+      "mmsi": 636093298,
+      "name": "RGR OKINAWA",
+      "lat": 38.929895,
+      "lon": -76.416485,
       "speed": 0,
-      "course": 0,
-      "heading": 511,
+      "course": 177,
+      "heading": 268,
       "ship_type": null,
-      "timestamp": "2026-12-05T13:46:52.863700+00:00"
+      "timestamp": "2026-12-05T21:42:55.154369+00:00"
     },
     {
-      "mmsi": 212452000,
-      "name": "KYPROS SKY",
-      "lat": 37.24198666666667,
-      "lon": -76.09666833333334,
-      "speed": 0.2,
-      "course": 123,
-      "heading": 214,
+      "mmsi": 538010283,
+      "name": "ATLANTIC ACTION II",
+      "lat": 38.94990333333333,
+      "lon": -76.40523499999999,
+      "speed": 0,
+      "course": 268,
+      "heading": 274,
       "ship_type": null,
-      "timestamp": "2026-12-05T13:46:54.054780+00:00"
+      "timestamp": "2026-12-05T21:42:55.552880+00:00"
     },
     {
-      "mmsi": 311046100,
-      "name": "PODLASIE",
-      "lat": 39.275861666666664,
-      "lon": -76.594415,
+      "mmsi": 366962220,
+      "name": "BART L.",
+      "lat": 39.442235,
+      "lon": -75.99364833333334,
       "speed": 0,
-      "course": 173.8,
-      "heading": 62,
+      "course": 148.5,
+      "heading": 45,
       "ship_type": null,
-      "timestamp": "2026-12-05T13:46:54.437852+00:00"
-    },
-    {
-      "mmsi": 372067000,
-      "name": "SANTA ALEXANDRA",
-      "lat": 36.87995,
-      "lon": -76.33116333333334,
-      "speed": 0,
-      "course": 162.2,
-      "heading": 95,
-      "ship_type": null,
-      "timestamp": "2026-12-05T13:46:54.437917+00:00"
-    },
-    {
-      "mmsi": 369970481,
-      "name": "YP707",
-      "lat": 38.983983333333335,
-      "lon": -76.46723333333333,
-      "speed": 0,
-      "course": 320,
-      "heading": 351,
-      "ship_type": null,
-      "timestamp": "2026-12-05T13:46:55.331646+00:00"
+      "timestamp": "2026-12-05T21:43:04.190925+00:00"
     }
   ]
 }
