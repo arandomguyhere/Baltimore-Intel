@@ -1,6 +1,238 @@
 {
-  "collected_at": "2026-12-06T11:23:17.060281+00:00",
+  "collected_at": "2026-12-06T19:26:58.071462+00:00",
   "source": "amtraker.com",
-  "total_trains": 0,
-  "trains": []
+  "total_trains": 21,
+  "trains": [
+    {
+      "trainNum": "20",
+      "routeName": "Crescent",
+      "lat": 38.981117429017544,
+      "lon": -76.82817301093277,
+      "heading": "NE",
+      "velocity": 104.943801879883,
+      "lastUpdate": "2026-12-06T14:25:09-05:00",
+      "nextStation": "Baltimore Airport",
+      "status": "Active"
+    },
+    {
+      "trainNum": "40",
+      "routeName": "Floridian",
+      "lat": 38.46277624165524,
+      "lon": -77.32435843684023,
+      "heading": "N",
+      "velocity": 69.0923690795898,
+      "lastUpdate": "2026-12-06T14:25:09-05:00",
+      "nextStation": "Alexandria",
+      "status": "Active"
+    },
+    {
+      "trainNum": "41",
+      "routeName": "Floridian",
+      "lat": 38.700901140753814,
+      "lon": -77.22255940863835,
+      "heading": "S",
+      "velocity": 69.2646102905273,
+      "lastUpdate": "2026-12-06T14:25:10-05:00",
+      "nextStation": "Richmond Staples Mill Road",
+      "status": "Active"
+    },
+    {
+      "trainNum": "42",
+      "routeName": "Pennsylvanian",
+      "lat": 39.99910780232337,
+      "lon": -75.25168026868599,
+      "heading": "S",
+      "velocity": 59.7531394958496,
+      "lastUpdate": "2026-12-06T14:25:10-05:00",
+      "nextStation": "Philadelphia 30th Street",
+      "status": "Active"
+    },
+    {
+      "trainNum": "45",
+      "routeName": "Pennsylvanian",
+      "lat": 39.96266599453025,
+      "lon": -75.18416010308415,
+      "heading": "SE",
+      "velocity": 16.0724143981934,
+      "lastUpdate": "2026-12-06T13:48:40-05:00",
+      "nextStation": "Philadelphia 30th Street",
+      "status": "Active"
+    },
+    {
+      "trainNum": "96",
+      "routeName": "Northeast Regional",
+      "lat": 39.53839524728639,
+      "lon": -76.11155905169258,
+      "heading": "NE",
+      "velocity": 106.789276123047,
+      "lastUpdate": "2026-12-06T14:25:09-05:00",
+      "nextStation": "Wilmington",
+      "status": "Active"
+    },
+    {
+      "trainNum": "105",
+      "routeName": "Carolinian / Piedmont",
+      "lat": 39.738365552536216,
+      "lon": -75.55437657646097,
+      "heading": "NW",
+      "velocity": 23.3697643280029,
+      "lastUpdate": "2026-12-06T14:22:40-05:00",
+      "nextStation": "Baltimore Penn",
+      "status": "Active"
+    },
+    {
+      "trainNum": "132",
+      "routeName": "Northeast Regional",
+      "lat": 38.90137078736586,
+      "lon": -77.00495528516336,
+      "heading": "N",
+      "velocity": 0,
+      "lastUpdate": "2026-12-06T14:55:00-05:00",
+      "nextStation": "Washington Union",
+      "status": "Predeparture"
+    },
+    {
+      "trainNum": "140",
+      "routeName": "Northeast Regional",
+      "lat": 39.994961229769956,
+      "lon": -75.16109643874546,
+      "heading": "NE",
+      "velocity": 58.6704635620117,
+      "lastUpdate": "2026-12-06T14:25:10-05:00",
+      "nextStation": "Trenton",
+      "status": "Active"
+    },
+    {
+      "trainNum": "155",
+      "routeName": "Northeast Regional",
+      "lat": 38.50896460566327,
+      "lon": -77.30770346645507,
+      "heading": "SW",
+      "velocity": 40.6438789367676,
+      "lastUpdate": "2026-12-06T14:20:40-05:00",
+      "nextStation": "Fredericksburg",
+      "status": "Active"
+    },
+    {
+      "trainNum": "156",
+      "routeName": "Northeast Regional",
+      "lat": 38.899467625992884,
+      "lon": -77.00466384495648,
+      "heading": "N",
+      "velocity": 0.0134216398000717,
+      "lastUpdate": "2026-12-06T14:25:10-05:00",
+      "nextStation": "Washington Union",
+      "status": "Active"
+    },
+    {
+      "trainNum": "157",
+      "routeName": "Northeast Regional",
+      "lat": 39.737736127470065,
+      "lon": -75.55274388490743,
+      "heading": "NW",
+      "velocity": 0.173983886837959,
+      "lastUpdate": "2026-12-06T14:25:09-05:00",
+      "nextStation": "Wilmington",
+      "status": "Active"
+    },
+    {
+      "trainNum": "195",
+      "routeName": "Northeast Regional",
+      "lat": 38.95475786428354,
+      "lon": -76.86644969426176,
+      "heading": "SW",
+      "velocity": 51.7167091369629,
+      "lastUpdate": "2026-12-06T14:25:10-05:00",
+      "nextStation": "New Carrollton",
+      "status": "Active"
+    },
+    {
+      "trainNum": "615",
+      "routeName": "Keystone",
+      "lat": 40.04648253269184,
+      "lon": -75.3899707203729,
+      "heading": "W",
+      "velocity": 67.9407043457031,
+      "lastUpdate": "2026-12-06T14:25:10-05:00",
+      "nextStation": "Paoli",
+      "status": "Active"
+    },
+    {
+      "trainNum": "670",
+      "routeName": "Keystone",
+      "lat": 40.14614910183238,
+      "lon": -76.6106437190087,
+      "heading": "E",
+      "velocity": 20.1137790679932,
+      "lastUpdate": "2026-12-06T14:24:11-05:00",
+      "nextStation": "Mount Joy",
+      "status": "Active"
+    },
+    {
+      "trainNum": "673",
+      "routeName": "Keystone",
+      "lat": 40.00759165923113,
+      "lon": -76.11633508341586,
+      "heading": "NW",
+      "velocity": 102.40193939209,
+      "lastUpdate": "2026-12-06T14:20:40-05:00",
+      "nextStation": "Lancaster",
+      "status": "Active"
+    },
+    {
+      "trainNum": "2215",
+      "routeName": "Acela",
+      "lat": 39.338512687954776,
+      "lon": -76.41955016406042,
+      "heading": "W",
+      "velocity": 124.716117858887,
+      "lastUpdate": "2026-12-06T14:25:10-05:00",
+      "nextStation": "Baltimore Penn",
+      "status": "Active"
+    },
+    {
+      "trainNum": "2216",
+      "routeName": "Acela",
+      "lat": 39.300174964689084,
+      "lon": -76.65085058811664,
+      "heading": "NE",
+      "velocity": 29.588005065918,
+      "lastUpdate": "2026-12-06T14:25:09-05:00",
+      "nextStation": "Baltimore Penn",
+      "status": "Active"
+    },
+    {
+      "trainNum": "2255",
+      "routeName": "Acela",
+      "lat": 38.99841708571055,
+      "lon": -76.79564126383961,
+      "heading": "SW",
+      "velocity": 124.331359863281,
+      "lastUpdate": "2026-12-06T14:25:10-05:00",
+      "nextStation": "Washington Union",
+      "status": "Active"
+    },
+    {
+      "trainNum": "2258",
+      "routeName": "Acela",
+      "lat": 39.85859721222574,
+      "lon": -75.3401431171082,
+      "heading": "NE",
+      "velocity": 109.721908569336,
+      "lastUpdate": "2026-12-06T14:25:10-05:00",
+      "nextStation": "Philadelphia 30th Street",
+      "status": "Active"
+    },
+    {
+      "trainNum": "2260",
+      "routeName": "Acela",
+      "lat": 38.90137078736586,
+      "lon": -77.00495528516336,
+      "heading": "N",
+      "velocity": 0,
+      "lastUpdate": "2026-12-06T14:40:00-05:00",
+      "nextStation": "Washington Union",
+      "status": "Predeparture"
+    }
+  ]
 }

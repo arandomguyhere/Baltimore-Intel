@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-06T11:23:50.451440+00:00",
+  "collected_at": "2026-12-06T19:27:31.963051+00:00",
   "source": "AISstream.io",
   "region": "Baltimore / Chesapeake Bay",
   "bbox": [
@@ -12,18 +12,40 @@
       -75.8
     ]
   ],
-  "vessel_count": 1,
+  "vessel_count": 3,
   "vessels": [
     {
-      "mmsi": 369494428,
-      "name": "CG49428",
-      "lat": 39.20108166666667,
-      "lon": -76.57464833333333,
+      "mmsi": 368185620,
+      "name": "FELLS POINT",
+      "lat": 39.25575666666667,
+      "lon": -76.53493833333333,
       "speed": 0,
-      "course": 0,
+      "course": 5.2,
       "heading": 511,
       "ship_type": null,
-      "timestamp": "2026-12-06T11:23:48.332355+00:00"
+      "timestamp": "2026-12-06T19:27:23.910428+00:00"
+    },
+    {
+      "mmsi": 366999646,
+      "name": "USCGC SLEDGE",
+      "lat": 39.180901666666664,
+      "lon": -76.43996833333334,
+      "speed": 5.1,
+      "course": 125.1,
+      "heading": 122,
+      "ship_type": null,
+      "timestamp": "2026-12-06T19:27:26.541647+00:00"
+    },
+    {
+      "mmsi": 367309390,
+      "name": "ALICE C",
+      "lat": 39.39417,
+      "lon": -76.06178666666666,
+      "speed": 3.7,
+      "course": 244.7,
+      "heading": 245,
+      "ship_type": null,
+      "timestamp": "2026-12-06T19:27:29.658170+00:00"
     }
   ]
 }
