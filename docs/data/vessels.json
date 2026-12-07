@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-06T19:27:31.963051+00:00",
+  "collected_at": "2026-12-07T01:25:13.907222+00:00",
   "source": "AISstream.io",
   "region": "Baltimore / Chesapeake Bay",
   "bbox": [
@@ -12,40 +12,95 @@
       -75.8
     ]
   ],
-  "vessel_count": 3,
+  "vessel_count": 8,
   "vessels": [
     {
-      "mmsi": 368185620,
-      "name": "FELLS POINT",
-      "lat": 39.25575666666667,
-      "lon": -76.53493833333333,
+      "mmsi": 367686270,
+      "name": "STASINOS BOYS",
+      "lat": 36.95786666666667,
+      "lon": -76.032915,
+      "speed": 8.3,
+      "course": 284.3,
+      "heading": 283,
+      "ship_type": null,
+      "timestamp": "2026-12-07T01:24:55.096061+00:00"
+    },
+    {
+      "mmsi": 369494428,
+      "name": "CG49428",
+      "lat": 39.201074999999996,
+      "lon": -76.57466500000001,
       "speed": 0,
-      "course": 5.2,
+      "course": 0,
       "heading": 511,
       "ship_type": null,
-      "timestamp": "2026-12-06T19:27:23.910428+00:00"
+      "timestamp": "2026-12-07T01:24:56.728894+00:00"
     },
     {
-      "mmsi": 366999646,
-      "name": "USCGC SLEDGE",
-      "lat": 39.180901666666664,
-      "lon": -76.43996833333334,
-      "speed": 5.1,
-      "course": 125.1,
-      "heading": 122,
+      "mmsi": 368396250,
+      "name": "ISABEL MCALLISTER",
+      "lat": 39.261269999999996,
+      "lon": -76.59957666666666,
+      "speed": 0.8,
+      "course": 328.1,
+      "heading": 320,
       "ship_type": null,
-      "timestamp": "2026-12-06T19:27:26.541647+00:00"
+      "timestamp": "2026-12-07T01:24:57.989616+00:00"
     },
     {
-      "mmsi": 367309390,
-      "name": "ALICE C",
-      "lat": 39.39417,
-      "lon": -76.06178666666666,
-      "speed": 3.7,
-      "course": 244.7,
-      "heading": 245,
+      "mmsi": 367618310,
+      "name": "JUSTINE MCALLISTER",
+      "lat": 39.25595833333333,
+      "lon": -76.55042499999999,
+      "speed": 0,
+      "course": 349.8,
+      "heading": 126,
       "ship_type": null,
-      "timestamp": "2026-12-06T19:27:29.658170+00:00"
+      "timestamp": "2026-12-07T01:25:03.978711+00:00"
+    },
+    {
+      "mmsi": 366946840,
+      "name": "MEAGHAN MARIE",
+      "lat": 39.22035833333334,
+      "lon": -76.50166166666666,
+      "speed": 0,
+      "course": 304.8,
+      "heading": 232,
+      "ship_type": null,
+      "timestamp": "2026-12-07T01:25:07.209662+00:00"
+    },
+    {
+      "mmsi": 368277530,
+      "name": "MISS MADELINE",
+      "lat": 39.20859666666667,
+      "lon": -76.58275666666667,
+      "speed": 0,
+      "course": 323.5,
+      "heading": 183,
+      "ship_type": null,
+      "timestamp": "2026-12-07T01:25:08.805363+00:00"
+    },
+    {
+      "mmsi": 367493020,
+      "name": "CASEY ANN",
+      "lat": 39.19726333333333,
+      "lon": -76.48246333333333,
+      "speed": 0.1,
+      "course": 79.1,
+      "heading": 188,
+      "ship_type": null,
+      "timestamp": "2026-12-07T01:25:11.125181+00:00"
+    },
+    {
+      "mmsi": 212452000,
+      "name": "KYPROS SKY",
+      "lat": 36.87996833333333,
+      "lon": -76.331165,
+      "speed": 0,
+      "course": 133.6,
+      "heading": 95,
+      "ship_type": null,
+      "timestamp": "2026-12-07T01:25:11.242989+00:00"
     }
   ]
 }
