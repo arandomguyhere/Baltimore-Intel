@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-07T10:15:03.098132+00:00",
+  "collected_at": "2026-12-07T23:51:55.925013+00:00",
   "source": "AISstream.io",
   "region": "Baltimore / Chesapeake Bay",
   "bbox": [
@@ -12,73 +12,29 @@
       -75.8
     ]
   ],
-  "vessel_count": 6,
+  "vessel_count": 2,
   "vessels": [
     {
-      "mmsi": 367450000,
-      "name": "US GOVERNMENT VESSEL",
-      "lat": 39.263556666666666,
-      "lon": -76.60079666666667,
-      "speed": 0,
-      "course": 347.3,
-      "heading": 330,
+      "mmsi": 368312320,
+      "name": "JANE MCALLISTER",
+      "lat": 36.93081666666667,
+      "lon": -76.33414666666665,
+      "speed": 3.5,
+      "course": 209,
+      "heading": 213,
       "ship_type": null,
-      "timestamp": "2026-12-07T10:14:50.809933+00:00"
+      "timestamp": "2026-12-07T23:51:44.763083+00:00"
     },
     {
-      "mmsi": 367309120,
-      "name": "MEDITERRANEAN DAWN",
-      "lat": 39.208594999999995,
-      "lon": -76.582385,
-      "speed": 0,
-      "course": 107,
+      "mmsi": 366878280,
+      "name": "PILOT BOAT PATAPSCO",
+      "lat": 38.945185,
+      "lon": -76.43863333333334,
+      "speed": 20.1,
+      "course": 325,
       "heading": 511,
       "ship_type": null,
-      "timestamp": "2026-12-07T10:14:50.978473+00:00"
-    },
-    {
-      "mmsi": 367618310,
-      "name": "JUSTINE MCALLISTER",
-      "lat": 39.25598,
-      "lon": -76.55041833333333,
-      "speed": 0,
-      "course": 297.1,
-      "heading": 106,
-      "ship_type": null,
-      "timestamp": "2026-12-07T10:14:52.510877+00:00"
-    },
-    {
-      "mmsi": 367327910,
-      "name": "GATEWAY ENDEAVOR",
-      "lat": 36.84225333333333,
-      "lon": -76.29965333333332,
-      "speed": 0,
-      "course": 37.7,
-      "heading": 265,
-      "ship_type": null,
-      "timestamp": "2026-12-07T10:14:55.551061+00:00"
-    },
-    {
-      "mmsi": 367446390,
-      "name": "KAREN MORAN",
-      "lat": 36.95413333333333,
-      "lon": -76.32776666666668,
-      "speed": 0,
-      "course": 11.4,
-      "heading": 187,
-      "ship_type": null,
-      "timestamp": "2026-12-07T10:14:57.069348+00:00"
-    },
-    {
-      "mmsi": 369970482,
-      "name": "YP708",
-      "lat": 38.98275,
-      "lon": -76.46592000000001,
-      "speed": 0,
-      "course": 172,
-      "heading": 511,
-      "ship_type": null,
-      "timestamp": "2026-12-07T10:14:57.227663+00:00"
+      "timestamp": "2026-12-07T23:51:51.631831+00:00"
     }
   ]
 }
