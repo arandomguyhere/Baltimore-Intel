@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-09T21:02:00.046583+00:00",
+  "collected_at": "2026-12-10T09:34:42.581704+00:00",
   "source": "AISstream.io",
   "region": "Baltimore / Chesapeake Bay",
   "bbox": [
@@ -12,6 +12,51 @@
       -75.8
     ]
   ],
-  "vessel_count": 0,
-  "vessels": []
+  "vessel_count": 4,
+  "vessels": [
+    {
+      "mmsi": 367766220,
+      "name": "DALE PYATT",
+      "lat": 39.207300000000004,
+      "lon": -76.48443333333333,
+      "speed": 0,
+      "course": 46.6,
+      "heading": 511,
+      "ship_type": null,
+      "timestamp": "2026-12-10T09:34:36.204909+00:00"
+    },
+    {
+      "mmsi": 338329000,
+      "name": "KINGS POINT",
+      "lat": 39.246433333333336,
+      "lon": -76.57094166666667,
+      "speed": 102.3,
+      "course": 360,
+      "heading": 221,
+      "ship_type": null,
+      "timestamp": "2026-12-10T09:34:36.382289+00:00"
+    },
+    {
+      "mmsi": 368412120,
+      "name": "REBECCA H",
+      "lat": 36.921455,
+      "lon": -76.16598166666667,
+      "speed": 0,
+      "course": 161.1,
+      "heading": 281,
+      "ship_type": null,
+      "timestamp": "2026-12-10T09:34:39.292430+00:00"
+    },
+    {
+      "mmsi": 303994000,
+      "name": "CAPE WRATH",
+      "lat": 39.261965000000004,
+      "lon": -76.60132,
+      "speed": 0,
+      "course": 0,
+      "heading": 511,
+      "ship_type": null,
+      "timestamp": "2026-12-10T09:34:40.331405+00:00"
+    }
+  ]
 }
