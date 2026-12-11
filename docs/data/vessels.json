@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-10T09:34:42.581704+00:00",
+  "collected_at": "2026-12-11T02:54:20.916953+00:00",
   "source": "AISstream.io",
   "region": "Baltimore / Chesapeake Bay",
   "bbox": [
@@ -12,51 +12,73 @@
       -75.8
     ]
   ],
-  "vessel_count": 4,
+  "vessel_count": 6,
   "vessels": [
     {
-      "mmsi": 367766220,
-      "name": "DALE PYATT",
-      "lat": 39.207300000000004,
-      "lon": -76.48443333333333,
-      "speed": 0,
-      "course": 46.6,
-      "heading": 511,
-      "ship_type": null,
-      "timestamp": "2026-12-10T09:34:36.204909+00:00"
-    },
-    {
-      "mmsi": 338329000,
-      "name": "KINGS POINT",
-      "lat": 39.246433333333336,
-      "lon": -76.57094166666667,
-      "speed": 102.3,
-      "course": 360,
-      "heading": 221,
-      "ship_type": null,
-      "timestamp": "2026-12-10T09:34:36.382289+00:00"
-    },
-    {
-      "mmsi": 368412120,
-      "name": "REBECCA H",
-      "lat": 36.921455,
-      "lon": -76.16598166666667,
-      "speed": 0,
-      "course": 161.1,
-      "heading": 281,
-      "ship_type": null,
-      "timestamp": "2026-12-10T09:34:39.292430+00:00"
-    },
-    {
-      "mmsi": 303994000,
-      "name": "CAPE WRATH",
-      "lat": 39.261965000000004,
-      "lon": -76.60132,
+      "mmsi": 368358680,
+      "name": "ATLAS",
+      "lat": 36.962893333333334,
+      "lon": -76.40870333333334,
       "speed": 0,
       "course": 0,
+      "heading": 24,
+      "ship_type": null,
+      "timestamp": "2026-12-11T02:53:59.275315+00:00"
+    },
+    {
+      "mmsi": 367807000,
+      "name": "CG IDA LEWIS",
+      "lat": 39.197208333333336,
+      "lon": -76.56882,
+      "speed": 0,
+      "course": 7.8,
+      "heading": 25,
+      "ship_type": null,
+      "timestamp": "2026-12-11T02:54:05.116988+00:00"
+    },
+    {
+      "mmsi": 366939170,
+      "name": "ATLAS",
+      "lat": 39.21986833333334,
+      "lon": -76.49786166666667,
+      "speed": 0,
+      "course": 331,
+      "heading": 81,
+      "ship_type": null,
+      "timestamp": "2026-12-11T02:54:11.512024+00:00"
+    },
+    {
+      "mmsi": 368371930,
+      "name": "OCEANUS VI",
+      "lat": 36.919505,
+      "lon": -76.18191,
+      "speed": 0,
+      "course": 261.3,
+      "heading": 261,
+      "ship_type": null,
+      "timestamp": "2026-12-11T02:54:15.019028+00:00"
+    },
+    {
+      "mmsi": 368414540,
+      "name": "NISSA KAY",
+      "lat": 37.009005,
+      "lon": -76.22399833333334,
+      "speed": 8.6,
+      "course": 280,
       "heading": 511,
       "ship_type": null,
-      "timestamp": "2026-12-10T09:34:40.331405+00:00"
+      "timestamp": "2026-12-11T02:54:19.006017+00:00"
+    },
+    {
+      "mmsi": 366837130,
+      "name": "SUSAN MORAN",
+      "lat": 36.951148333333336,
+      "lon": -76.32853166666668,
+      "speed": 0.1,
+      "course": 272.8,
+      "heading": 99,
+      "ship_type": null,
+      "timestamp": "2026-12-11T02:54:20.167587+00:00"
     }
   ]
 }
