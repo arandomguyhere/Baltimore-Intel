@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-11T19:00:16.308940+00:00",
+  "collected_at": "2026-12-12T10:04:02.406389+00:00",
   "source": "AISstream.io",
   "region": "Baltimore / Chesapeake Bay",
   "bbox": [
@@ -12,73 +12,62 @@
       -75.8
     ]
   ],
-  "vessel_count": 6,
+  "vessel_count": 5,
   "vessels": [
     {
-      "mmsi": 311001627,
-      "name": "SAGA SKY",
-      "lat": 38.52902666666667,
-      "lon": -76.41948333333333,
-      "speed": 11.7,
-      "course": 335.7,
-      "heading": 335,
-      "ship_type": null,
-      "timestamp": "2026-12-11T18:59:54.694864+00:00"
-    },
-    {
-      "mmsi": 367314530,
-      "name": "ALEXANDER,DUFF",
-      "lat": 37.65902833333334,
-      "lon": -76.44067833333334,
+      "mmsi": 538009916,
+      "name": "POCHARD",
+      "lat": 38.92744833333334,
+      "lon": -76.40831499999999,
       "speed": 0,
-      "course": 350,
-      "heading": 13,
+      "course": 171.1,
+      "heading": 5,
       "ship_type": null,
-      "timestamp": "2026-12-11T19:00:02.869686+00:00"
+      "timestamp": "2026-12-12T10:03:43.006921+00:00"
     },
     {
-      "mmsi": 368006020,
-      "name": "ROSEMARY MCALLISTER",
-      "lat": 36.95624833333333,
-      "lon": -76.41547166666666,
-      "speed": 10.6,
-      "course": 117.5,
-      "heading": 117,
+      "mmsi": 366948330,
+      "name": "NIGHT HAWK",
+      "lat": 38.818133333333336,
+      "lon": -76.42546666666667,
+      "speed": 7.5,
+      "course": 194.5,
+      "heading": 194,
       "ship_type": null,
-      "timestamp": "2026-12-11T19:00:05.818484+00:00"
-    },
-    {
-      "mmsi": 368219010,
-      "name": "VENGEANCE",
-      "lat": 36.858619999999995,
-      "lon": -76.34680666666667,
-      "speed": 0,
-      "course": 290.9,
-      "heading": 343,
-      "ship_type": null,
-      "timestamp": "2026-12-11T19:00:06.504515+00:00"
+      "timestamp": "2026-12-12T10:03:50.605442+00:00"
     },
     {
       "mmsi": 352003962,
       "name": "ARAUCANO",
-      "lat": 39.22178666666667,
-      "lon": -76.57673333333334,
-      "speed": 0,
-      "course": 182.3,
-      "heading": 276,
+      "lat": 38.87216,
+      "lon": -76.39814666666666,
+      "speed": 11.6,
+      "course": 186.5,
+      "heading": 187,
       "ship_type": null,
-      "timestamp": "2026-12-11T19:00:09.051339+00:00"
+      "timestamp": "2026-12-12T10:03:50.988404+00:00"
     },
     {
-      "mmsi": 338926101,
-      "name": "CG26101",
-      "lat": 39.19818,
-      "lon": -76.57424999999999,
-      "speed": 7.7,
-      "course": 352.6,
-      "heading": 511,
+      "mmsi": 368391490,
+      "name": "MOLLY J",
+      "lat": 36.923985,
+      "lon": -76.33133333333333,
+      "speed": 0,
+      "course": 234.6,
+      "heading": 196,
       "ship_type": null,
-      "timestamp": "2026-12-11T19:00:09.301491+00:00"
+      "timestamp": "2026-12-12T10:03:57.696352+00:00"
+    },
+    {
+      "mmsi": 366962220,
+      "name": "BART L.",
+      "lat": 39.45005833333333,
+      "lon": -75.987085,
+      "speed": 0.2,
+      "course": 65.4,
+      "heading": 45,
+      "ship_type": null,
+      "timestamp": "2026-12-12T10:04:01.184570+00:00"
     }
   ]
 }
