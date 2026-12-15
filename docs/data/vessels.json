@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-14T06:03:57.100554+00:00",
+  "collected_at": "2026-12-15T01:38:49.449794+00:00",
   "source": "AISstream.io",
   "region": "Baltimore / Chesapeake Bay",
   "bbox": [
@@ -12,73 +12,18 @@
       -75.8
     ]
   ],
-  "vessel_count": 6,
+  "vessel_count": 1,
   "vessels": [
     {
-      "mmsi": 368265230,
-      "name": "KAYLA T",
-      "lat": 36.960813333333334,
-      "lon": -76.40852333333333,
-      "speed": 0,
-      "course": 226.4,
-      "heading": 511,
+      "mmsi": 636025096,
+      "name": "ASL ACE",
+      "lat": 38.54629,
+      "lon": -76.42939833333334,
+      "speed": 13.1,
+      "course": 333.4,
+      "heading": 333,
       "ship_type": null,
-      "timestamp": "2026-12-14T06:03:35.421694+00:00"
-    },
-    {
-      "mmsi": 367422430,
-      "name": "COMET",
-      "lat": 39.220166666666664,
-      "lon": -76.5018,
-      "speed": 0,
-      "course": 233.2,
-      "heading": 511,
-      "ship_type": null,
-      "timestamp": "2026-12-14T06:03:39.245318+00:00"
-    },
-    {
-      "mmsi": 368277530,
-      "name": "MISS MADELINE",
-      "lat": 39.208545,
-      "lon": -76.58282333333334,
-      "speed": 0,
-      "course": 284.3,
-      "heading": 188,
-      "ship_type": null,
-      "timestamp": "2026-12-14T06:03:41.132207+00:00"
-    },
-    {
-      "mmsi": 368391490,
-      "name": "MOLLY J",
-      "lat": 36.92747833333333,
-      "lon": -76.33243,
-      "speed": 0,
-      "course": 144.7,
-      "heading": 124,
-      "ship_type": null,
-      "timestamp": "2026-12-14T06:03:46.569034+00:00"
-    },
-    {
-      "mmsi": 636018304,
-      "name": "SIEM ARISTOTLE",
-      "lat": 38.96236666666667,
-      "lon": -76.395195,
-      "speed": 0,
-      "course": 128.1,
-      "heading": 32,
-      "ship_type": null,
-      "timestamp": "2026-12-14T06:03:46.937650+00:00"
-    },
-    {
-      "mmsi": 538012157,
-      "name": "SEA GLORY",
-      "lat": 38.402431666666665,
-      "lon": -76.34911833333334,
-      "speed": 11.2,
-      "course": 157.6,
-      "heading": 157,
-      "ship_type": null,
-      "timestamp": "2026-12-14T06:03:51.400059+00:00"
+      "timestamp": "2026-12-15T01:38:46.381150+00:00"
     }
   ]
 }
