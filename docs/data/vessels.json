@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-17T19:21:00.766145+00:00",
+  "collected_at": "2026-12-17T22:57:50.606708+00:00",
   "source": "AISstream.io",
   "region": "Baltimore / Chesapeake Bay",
   "bbox": [
@@ -12,62 +12,40 @@
       -75.8
     ]
   ],
-  "vessel_count": 5,
+  "vessel_count": 3,
   "vessels": [
     {
-      "mmsi": 338514578,
-      "name": "KLASY LADY FB19",
-      "lat": 39.01427666666667,
-      "lon": -76.40234000000001,
+      "mmsi": 367027570,
+      "name": "DEBRA C",
+      "lat": 39.213215,
+      "lon": -76.54096333333334,
       "speed": 0,
-      "course": 360,
-      "heading": 511,
+      "course": 255.6,
+      "heading": 223,
       "ship_type": null,
-      "timestamp": "2026-12-17T19:20:51.581743+00:00"
+      "timestamp": "2026-12-17T22:57:39.383587+00:00"
     },
     {
-      "mmsi": 366939170,
-      "name": "ATLAS",
-      "lat": 39.21998166666666,
-      "lon": -76.49718833333333,
+      "mmsi": 366852680,
+      "name": "DAVID WINSLOW",
+      "lat": 38.79721833333333,
+      "lon": -76.36814833333332,
       "speed": 0,
-      "course": 317.8,
-      "heading": 270,
+      "course": 217.9,
+      "heading": 223,
       "ship_type": null,
-      "timestamp": "2026-12-17T19:20:51.581798+00:00"
+      "timestamp": "2026-12-17T22:57:41.176581+00:00"
     },
     {
-      "mmsi": 368015740,
-      "name": "PINNERS POINT",
-      "lat": 36.970265000000005,
-      "lon": -76.41590500000001,
+      "mmsi": 366904380,
+      "name": "COLONEL",
+      "lat": 36.923741666666665,
+      "lon": -76.33000833333334,
       "speed": 0,
-      "course": 338.6,
-      "heading": 158,
+      "course": 265.6,
+      "heading": 169,
       "ship_type": null,
-      "timestamp": "2026-12-17T19:20:53.910922+00:00"
-    },
-    {
-      "mmsi": 338576127,
-      "name": "FIREBOAT 36",
-      "lat": 38.97189,
-      "lon": -76.48435166666667,
-      "speed": 0,
-      "course": 360,
-      "heading": 511,
-      "ship_type": null,
-      "timestamp": "2026-12-17T19:20:56.876355+00:00"
-    },
-    {
-      "mmsi": 311000899,
-      "name": "LAKE PEARL",
-      "lat": 39.19363333333333,
-      "lon": -76.48426666666666,
-      "speed": 3.6,
-      "course": 291,
-      "heading": 293,
-      "ship_type": null,
-      "timestamp": "2026-12-17T19:20:59.321187+00:00"
+      "timestamp": "2026-12-17T22:57:45.445689+00:00"
     }
   ]
 }
