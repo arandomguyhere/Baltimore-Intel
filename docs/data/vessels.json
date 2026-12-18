@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-18T19:18:52.297966+00:00",
+  "collected_at": "2026-12-18T22:58:35.394017+00:00",
   "source": "AISstream.io",
   "region": "Baltimore / Chesapeake Bay",
   "bbox": [
@@ -12,29 +12,106 @@
       -75.8
     ]
   ],
-  "vessel_count": 2,
+  "vessel_count": 9,
   "vessels": [
     {
-      "mmsi": 368926258,
-      "name": "CATLETT",
-      "lat": 39.26698666666667,
-      "lon": -76.57952833333334,
+      "mmsi": 636024993,
+      "name": "MSC DORADO VIII",
+      "lat": 36.87774,
+      "lon": -76.35009666666666,
       "speed": 0,
-      "course": 98.6,
-      "heading": 511,
+      "course": 347.5,
+      "heading": 347,
       "ship_type": null,
-      "timestamp": "2026-12-18T19:18:42.887070+00:00"
+      "timestamp": "2026-12-18T22:58:15.678700+00:00"
     },
     {
-      "mmsi": 368015740,
-      "name": "PINNERS POINT",
-      "lat": 36.957766666666664,
-      "lon": -76.42223166666666,
-      "speed": 5.6,
-      "course": 306.1,
-      "heading": 305,
+      "mmsi": 368219010,
+      "name": "VENGEANCE",
+      "lat": 36.858615,
+      "lon": -76.34680666666667,
+      "speed": 0,
+      "course": 315.3,
+      "heading": 340,
       "ship_type": null,
-      "timestamp": "2026-12-18T19:18:44.130465+00:00"
+      "timestamp": "2026-12-18T22:58:16.339189+00:00"
+    },
+    {
+      "mmsi": 372051000,
+      "name": "MSC VITTORIA",
+      "lat": 39.25082333333333,
+      "lon": -76.54172166666667,
+      "speed": 0,
+      "course": 307.3,
+      "heading": 307,
+      "ship_type": null,
+      "timestamp": "2026-12-18T22:58:19.088212+00:00"
+    },
+    {
+      "mmsi": 366837130,
+      "name": "SUSAN MORAN",
+      "lat": 36.951168333333335,
+      "lon": -76.32848833333334,
+      "speed": 0,
+      "course": 25.7,
+      "heading": 99,
+      "ship_type": null,
+      "timestamp": "2026-12-18T22:58:19.425386+00:00"
+    },
+    {
+      "mmsi": 368382440,
+      "name": "PATRICIA B. MORAN",
+      "lat": 36.910221666666665,
+      "lon": -76.3276,
+      "speed": 0,
+      "course": 96.5,
+      "heading": 89,
+      "ship_type": null,
+      "timestamp": "2026-12-18T22:58:19.425457+00:00"
+    },
+    {
+      "mmsi": 368357570,
+      "name": "PAUL T. MORAN",
+      "lat": 36.90857333333334,
+      "lon": -76.327455,
+      "speed": 0.1,
+      "course": 174.9,
+      "heading": 82,
+      "ship_type": null,
+      "timestamp": "2026-12-18T22:58:27.742718+00:00"
+    },
+    {
+      "mmsi": 367091750,
+      "name": "CAPT. AJ FOURNIER",
+      "lat": 39.21978,
+      "lon": -76.50226500000001,
+      "speed": 0,
+      "course": 273.6,
+      "heading": 511,
+      "ship_type": null,
+      "timestamp": "2026-12-18T22:58:29.988334+00:00"
+    },
+    {
+      "mmsi": 374249000,
+      "name": "RED ORCHID",
+      "lat": 36.925221666666665,
+      "lon": -76.3404,
+      "speed": 11.5,
+      "course": 184.5,
+      "heading": 183,
+      "ship_type": null,
+      "timestamp": "2026-12-18T22:58:32.778733+00:00"
+    },
+    {
+      "mmsi": 366962220,
+      "name": "BART L.",
+      "lat": 38.971675,
+      "lon": -76.39094,
+      "speed": 6.1,
+      "course": 196.3,
+      "heading": 196,
+      "ship_type": null,
+      "timestamp": "2026-12-18T22:58:33.661461+00:00"
     }
   ]
 }
