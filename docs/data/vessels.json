@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-18T14:45:49.695525+00:00",
+  "collected_at": "2026-12-18T19:18:52.297966+00:00",
   "source": "AISstream.io",
   "region": "Baltimore / Chesapeake Bay",
   "bbox": [
@@ -12,18 +12,29 @@
       -75.8
     ]
   ],
-  "vessel_count": 1,
+  "vessel_count": 2,
   "vessels": [
     {
-      "mmsi": 367367390,
-      "name": "DIAMOND COAST",
-      "lat": 39.21458500000001,
-      "lon": -76.57630999999999,
-      "speed": 2.1,
-      "course": 226.9,
-      "heading": 242,
+      "mmsi": 368926258,
+      "name": "CATLETT",
+      "lat": 39.26698666666667,
+      "lon": -76.57952833333334,
+      "speed": 0,
+      "course": 98.6,
+      "heading": 511,
       "ship_type": null,
-      "timestamp": "2026-12-18T14:45:44.773565+00:00"
+      "timestamp": "2026-12-18T19:18:42.887070+00:00"
+    },
+    {
+      "mmsi": 368015740,
+      "name": "PINNERS POINT",
+      "lat": 36.957766666666664,
+      "lon": -76.42223166666666,
+      "speed": 5.6,
+      "course": 306.1,
+      "heading": 305,
+      "ship_type": null,
+      "timestamp": "2026-12-18T19:18:44.130465+00:00"
     }
   ]
 }
