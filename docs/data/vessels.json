@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-18T07:56:59.584779+00:00",
+  "collected_at": "2026-12-18T14:45:49.695525+00:00",
   "source": "AISstream.io",
   "region": "Baltimore / Chesapeake Bay",
   "bbox": [
@@ -12,84 +12,18 @@
       -75.8
     ]
   ],
-  "vessel_count": 7,
+  "vessel_count": 1,
   "vessels": [
     {
-      "mmsi": 368006020,
-      "name": "ROSEMARY MCALLISTER",
-      "lat": 36.90862666666667,
-      "lon": -76.32752333333333,
-      "speed": 0,
-      "course": 25.6,
-      "heading": 83,
+      "mmsi": 367367390,
+      "name": "DIAMOND COAST",
+      "lat": 39.21458500000001,
+      "lon": -76.57630999999999,
+      "speed": 2.1,
+      "course": 226.9,
+      "heading": 242,
       "ship_type": null,
-      "timestamp": "2026-12-18T07:56:39.071327+00:00"
-    },
-    {
-      "mmsi": 366841550,
-      "name": "SURRIE MORAN",
-      "lat": 36.95164333333333,
-      "lon": -76.32894166666667,
-      "speed": 0,
-      "course": 215.2,
-      "heading": 272,
-      "ship_type": null,
-      "timestamp": "2026-12-18T07:56:43.075589+00:00"
-    },
-    {
-      "mmsi": 368453080,
-      "name": "PESCADERO PT",
-      "lat": 38.797180000000004,
-      "lon": -76.36837999999999,
-      "speed": 0,
-      "course": 326.4,
-      "heading": 511,
-      "ship_type": null,
-      "timestamp": "2026-12-18T07:56:43.557250+00:00"
-    },
-    {
-      "mmsi": 368077920,
-      "name": "RANGER",
-      "lat": 39.186193333333335,
-      "lon": -76.28521833333333,
-      "speed": 5.5,
-      "course": 214.9,
-      "heading": 219,
-      "ship_type": null,
-      "timestamp": "2026-12-18T07:56:44.213750+00:00"
-    },
-    {
-      "mmsi": 366999646,
-      "name": "USCGC SLEDGE",
-      "lat": 39.200518333333335,
-      "lon": -76.57429333333333,
-      "speed": 0,
-      "course": 0,
-      "heading": 332,
-      "ship_type": null,
-      "timestamp": "2026-12-18T07:56:50.189288+00:00"
-    },
-    {
-      "mmsi": 209251000,
-      "name": "PUSAN C",
-      "lat": 37.25366666666666,
-      "lon": -76.12856333333335,
-      "speed": 17.3,
-      "course": 197.1,
-      "heading": 197,
-      "ship_type": null,
-      "timestamp": "2026-12-18T07:56:50.489003+00:00"
-    },
-    {
-      "mmsi": 259895000,
-      "name": "TIRRANNA",
-      "lat": 39.244103333333335,
-      "lon": -76.53789166666667,
-      "speed": 0,
-      "course": 50.8,
-      "heading": 325,
-      "ship_type": null,
-      "timestamp": "2026-12-18T07:56:58.572952+00:00"
+      "timestamp": "2026-12-18T14:45:44.773565+00:00"
     }
   ]
 }
