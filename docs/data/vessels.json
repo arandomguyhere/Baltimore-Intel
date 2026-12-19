@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-19T01:57:40.589728+00:00",
+  "collected_at": "2026-12-19T07:35:04.075685+00:00",
   "source": "AISstream.io",
   "region": "Baltimore / Chesapeake Bay",
   "bbox": [
@@ -12,95 +12,62 @@
       -75.8
     ]
   ],
-  "vessel_count": 8,
+  "vessel_count": 5,
   "vessels": [
     {
-      "mmsi": 303829003,
-      "name": "TSV-5 VINDICATOR",
-      "lat": 36.91614833333333,
-      "lon": -76.1821,
+      "mmsi": 367177840,
+      "name": "BART TURECAMO",
+      "lat": 39.377050000000004,
+      "lon": -76.110115,
+      "speed": 10.9,
+      "course": 63,
+      "heading": 63,
+      "ship_type": null,
+      "timestamp": "2026-12-19T07:34:48.135345+00:00"
+    },
+    {
+      "mmsi": 636021290,
+      "name": "ATHENS TRADER",
+      "lat": 37.22618333333333,
+      "lon": -76.10286666666666,
       "speed": 0,
-      "course": 185.4,
-      "heading": 91,
+      "course": 57,
+      "heading": 67,
       "ship_type": null,
-      "timestamp": "2026-12-19T01:57:16.680987+00:00"
+      "timestamp": "2026-12-19T07:34:50.359308+00:00"
     },
     {
-      "mmsi": 368357570,
-      "name": "PAUL T. MORAN",
-      "lat": 36.85808166666666,
-      "lon": -76.320265,
+      "mmsi": 367866000,
+      "name": "LEROY GRUMMAN",
+      "lat": 36.944098333333336,
+      "lon": -76.33211,
       "speed": 0,
-      "course": 190,
-      "heading": 95,
+      "course": 155,
+      "heading": 267,
       "ship_type": null,
-      "timestamp": "2026-12-19T01:57:17.983733+00:00"
+      "timestamp": "2026-12-19T07:34:53.511014+00:00"
     },
     {
-      "mmsi": 366939170,
-      "name": "ATLAS",
-      "lat": 39.19578166666667,
-      "lon": -76.48566166666666,
-      "speed": 0.1,
-      "course": 268.8,
-      "heading": 159,
-      "ship_type": null,
-      "timestamp": "2026-12-19T01:57:20.533012+00:00"
-    },
-    {
-      "mmsi": 367161960,
-      "name": "TIMOTHY M",
-      "lat": 38.65916666666667,
-      "lon": -76.43693333333334,
-      "speed": 9.1,
-      "course": 359.8,
-      "heading": 359,
-      "ship_type": null,
-      "timestamp": "2026-12-19T01:57:23.509511+00:00"
-    },
-    {
-      "mmsi": 367185680,
-      "name": "EAST COAST",
-      "lat": 39.03415833333334,
-      "lon": -76.38153000000001,
+      "mmsi": 369494428,
+      "name": "CG49428",
+      "lat": 39.20109333333333,
+      "lon": -76.57465166666665,
       "speed": 0,
-      "course": 304,
-      "heading": 165,
-      "ship_type": null,
-      "timestamp": "2026-12-19T01:57:28.221180+00:00"
-    },
-    {
-      "mmsi": 367159090,
-      "name": "WILLIAM E POOLE",
-      "lat": 36.935386666666666,
-      "lon": -76.33680166666666,
-      "speed": 7.6,
-      "course": 0.7,
+      "course": 0,
       "heading": 511,
       "ship_type": null,
-      "timestamp": "2026-12-19T01:57:28.545133+00:00"
+      "timestamp": "2026-12-19T07:34:56.616252+00:00"
     },
     {
-      "mmsi": 338243006,
-      "name": "EMMANOU",
-      "lat": 37.01683333333334,
-      "lon": -76.34204500000001,
+      "mmsi": 367308110,
+      "name": "THE HUNTER",
+      "lat": 39.268366666666665,
+      "lon": -76.58114,
       "speed": 0,
-      "course": 285.4,
-      "heading": 92,
+      "course": 271.6,
+      "heading": 511,
       "ship_type": null,
-      "timestamp": "2026-12-19T01:57:37.820772+00:00"
-    },
-    {
-      "mmsi": 538009997,
-      "name": "DOKOS",
-      "lat": 39.222858333333335,
-      "lon": -76.57741166666666,
-      "speed": 0,
-      "course": 316.3,
-      "heading": 271,
-      "ship_type": null,
-      "timestamp": "2026-12-19T01:57:38.559118+00:00"
+      "timestamp": "2026-12-19T07:35:02.346726+00:00"
     }
   ]
 }
