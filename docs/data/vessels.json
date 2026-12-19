@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-19T07:35:04.075685+00:00",
+  "collected_at": "2026-12-19T13:36:42.982850+00:00",
   "source": "AISstream.io",
   "region": "Baltimore / Chesapeake Bay",
   "bbox": [
@@ -12,62 +12,73 @@
       -75.8
     ]
   ],
-  "vessel_count": 5,
+  "vessel_count": 6,
   "vessels": [
     {
-      "mmsi": 367177840,
-      "name": "BART TURECAMO",
-      "lat": 39.377050000000004,
-      "lon": -76.110115,
-      "speed": 10.9,
-      "course": 63,
-      "heading": 63,
+      "mmsi": 368235760,
+      "name": "JAN MORAN",
+      "lat": 36.91601333333333,
+      "lon": -76.32962333333333,
+      "speed": 0,
+      "course": 300.6,
+      "heading": 233,
       "ship_type": null,
-      "timestamp": "2026-12-19T07:34:48.135345+00:00"
+      "timestamp": "2026-12-19T13:36:22.114613+00:00"
     },
     {
-      "mmsi": 636021290,
-      "name": "ATHENS TRADER",
-      "lat": 37.22618333333333,
-      "lon": -76.10286666666666,
+      "mmsi": 259895000,
+      "name": "TIRRANNA",
+      "lat": 39.25080833333333,
+      "lon": -76.58067333333334,
       "speed": 0,
-      "course": 57,
-      "heading": 67,
+      "course": 206.2,
+      "heading": 33,
       "ship_type": null,
-      "timestamp": "2026-12-19T07:34:50.359308+00:00"
+      "timestamp": "2026-12-19T13:36:22.114667+00:00"
     },
     {
-      "mmsi": 367866000,
-      "name": "LEROY GRUMMAN",
-      "lat": 36.944098333333336,
-      "lon": -76.33211,
-      "speed": 0,
-      "course": 155,
-      "heading": 267,
-      "ship_type": null,
-      "timestamp": "2026-12-19T07:34:53.511014+00:00"
-    },
-    {
-      "mmsi": 369494428,
-      "name": "CG49428",
-      "lat": 39.20109333333333,
-      "lon": -76.57465166666665,
-      "speed": 0,
-      "course": 0,
+      "mmsi": 368081170,
+      "name": "HUNTSMAN",
+      "lat": 36.914625,
+      "lon": -76.18412,
+      "speed": 0.4,
+      "course": 99.1,
       "heading": 511,
       "ship_type": null,
-      "timestamp": "2026-12-19T07:34:56.616252+00:00"
+      "timestamp": "2026-12-19T13:36:27.175526+00:00"
     },
     {
-      "mmsi": 367308110,
-      "name": "THE HUNTER",
-      "lat": 39.268366666666665,
-      "lon": -76.58114,
+      "mmsi": 367029690,
+      "name": "IVORY COAST",
+      "lat": 39.264671666666665,
+      "lon": -76.57193166666666,
       "speed": 0,
-      "course": 271.6,
-      "heading": 511,
+      "course": 257.1,
+      "heading": 86,
       "ship_type": null,
-      "timestamp": "2026-12-19T07:35:02.346726+00:00"
+      "timestamp": "2026-12-19T13:36:35.254283+00:00"
+    },
+    {
+      "mmsi": 538009997,
+      "name": "DOKOS",
+      "lat": 39.222895,
+      "lon": -76.57744,
+      "speed": 0,
+      "course": 316.3,
+      "heading": 271,
+      "ship_type": null,
+      "timestamp": "2026-12-19T13:36:38.249639+00:00"
+    },
+    {
+      "mmsi": 636024229,
+      "name": "THALEIA",
+      "lat": 36.96695833333333,
+      "lon": -76.42943333333332,
+      "speed": 0,
+      "course": 23.5,
+      "heading": 43,
+      "ship_type": null,
+      "timestamp": "2026-12-19T13:36:39.280606+00:00"
     }
   ]
 }
