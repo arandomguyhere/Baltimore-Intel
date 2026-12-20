@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-20T19:01:51.280525+00:00",
+  "collected_at": "2026-12-20T22:22:04.714206+00:00",
   "source": "AISstream.io",
   "region": "Baltimore / Chesapeake Bay",
   "bbox": [
@@ -12,51 +12,106 @@
       -75.8
     ]
   ],
-  "vessel_count": 4,
+  "vessel_count": 9,
   "vessels": [
     {
-      "mmsi": 352004564,
-      "name": "PONTUS HIGHWAY",
-      "lat": 39.255855,
-      "lon": -76.53560999999999,
+      "mmsi": 255917389,
+      "name": "ARMIA KRAJOWA",
+      "lat": 39.249525,
+      "lon": -76.537695,
       "speed": 0,
-      "course": 40.1,
-      "heading": 13,
+      "course": 24.6,
+      "heading": 195,
       "ship_type": null,
-      "timestamp": "2026-12-20T19:01:38.736657+00:00"
+      "timestamp": "2026-12-20T22:21:39.682244+00:00"
     },
     {
-      "mmsi": 366962220,
-      "name": "BART L.",
-      "lat": 39.036715,
-      "lon": -76.37208333333334,
-      "speed": 0.7,
-      "course": 215.4,
-      "heading": 182,
+      "mmsi": 367567990,
+      "name": "KENDALL J HEBERT",
+      "lat": 38.87976166666667,
+      "lon": -76.41761166666667,
+      "speed": 3.5,
+      "course": 11.6,
+      "heading": 41,
       "ship_type": null,
-      "timestamp": "2026-12-20T19:01:40.312302+00:00"
+      "timestamp": "2026-12-20T22:21:40.044142+00:00"
     },
     {
-      "mmsi": 369970039,
-      "name": "YP703",
-      "lat": 38.98434666666667,
-      "lon": -76.46696833333334,
+      "mmsi": 368453080,
+      "name": "PESCADERO PT",
+      "lat": 38.797205,
+      "lon": -76.36840333333333,
       "speed": 0,
-      "course": 181.4,
+      "course": 317.7,
       "heading": 511,
       "ship_type": null,
-      "timestamp": "2026-12-20T19:01:41.450420+00:00"
+      "timestamp": "2026-12-20T22:21:43.345894+00:00"
     },
     {
-      "mmsi": 367185680,
-      "name": "EAST COAST",
-      "lat": 38.823748333333334,
-      "lon": -76.38898666666667,
-      "speed": 7.4,
-      "course": 148.4,
-      "heading": 155,
+      "mmsi": 369970478,
+      "name": "YP704",
+      "lat": 38.98409,
+      "lon": -76.46744833333334,
+      "speed": 0,
+      "course": 214.2,
+      "heading": 8,
       "ship_type": null,
-      "timestamp": "2026-12-20T19:01:48.043109+00:00"
+      "timestamp": "2026-12-20T22:21:43.895652+00:00"
+    },
+    {
+      "mmsi": 367029960,
+      "name": "CALUSA COAST",
+      "lat": 39.26014833333333,
+      "lon": -76.55355,
+      "speed": 0,
+      "course": 6.3,
+      "heading": 280,
+      "ship_type": null,
+      "timestamp": "2026-12-20T22:21:49.547036+00:00"
+    },
+    {
+      "mmsi": 367097970,
+      "name": "CRYSTAL COAST",
+      "lat": 37.061659999999996,
+      "lon": -76.25698666666668,
+      "speed": 6.7,
+      "course": 194.5,
+      "heading": 511,
+      "ship_type": null,
+      "timestamp": "2026-12-20T22:21:51.571882+00:00"
+    },
+    {
+      "mmsi": 368235760,
+      "name": "JAN MORAN",
+      "lat": 36.95955,
+      "lon": -76.33659166666666,
+      "speed": 9.1,
+      "course": 183.7,
+      "heading": 183,
+      "ship_type": null,
+      "timestamp": "2026-12-20T22:21:52.111528+00:00"
+    },
+    {
+      "mmsi": 367686270,
+      "name": "STASINOS BOYS",
+      "lat": 36.924414999999996,
+      "lon": -76.32953,
+      "speed": 0,
+      "course": 125.6,
+      "heading": 168,
+      "ship_type": null,
+      "timestamp": "2026-12-20T22:21:54.853906+00:00"
+    },
+    {
+      "mmsi": 367308110,
+      "name": "THE HUNTER",
+      "lat": 39.26837,
+      "lon": -76.58119666666667,
+      "speed": 0,
+      "course": 268.4,
+      "heading": 511,
+      "ship_type": null,
+      "timestamp": "2026-12-20T22:22:01.655477+00:00"
     }
   ]
 }
