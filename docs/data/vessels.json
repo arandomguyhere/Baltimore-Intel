@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-20T22:22:04.714206+00:00",
+  "collected_at": "2026-12-21T01:28:04.239500+00:00",
   "source": "AISstream.io",
   "region": "Baltimore / Chesapeake Bay",
   "bbox": [
@@ -12,106 +12,117 @@
       -75.8
     ]
   ],
-  "vessel_count": 9,
+  "vessel_count": 10,
   "vessels": [
     {
-      "mmsi": 255917389,
-      "name": "ARMIA KRAJOWA",
-      "lat": 39.249525,
-      "lon": -76.537695,
+      "mmsi": 369494428,
+      "name": "CG49428",
+      "lat": 39.20107666666667,
+      "lon": -76.57465166666665,
       "speed": 0,
-      "course": 24.6,
-      "heading": 195,
-      "ship_type": null,
-      "timestamp": "2026-12-20T22:21:39.682244+00:00"
-    },
-    {
-      "mmsi": 367567990,
-      "name": "KENDALL J HEBERT",
-      "lat": 38.87976166666667,
-      "lon": -76.41761166666667,
-      "speed": 3.5,
-      "course": 11.6,
-      "heading": 41,
-      "ship_type": null,
-      "timestamp": "2026-12-20T22:21:40.044142+00:00"
-    },
-    {
-      "mmsi": 368453080,
-      "name": "PESCADERO PT",
-      "lat": 38.797205,
-      "lon": -76.36840333333333,
-      "speed": 0,
-      "course": 317.7,
+      "course": 0,
       "heading": 511,
       "ship_type": null,
-      "timestamp": "2026-12-20T22:21:43.345894+00:00"
+      "timestamp": "2026-12-21T01:27:36.877045+00:00"
+    },
+    {
+      "mmsi": 352871000,
+      "name": "MSC CANDICE",
+      "lat": 38.06138833333333,
+      "lon": -76.21559333333333,
+      "speed": 16.6,
+      "course": 353,
+      "heading": 353,
+      "ship_type": null,
+      "timestamp": "2026-12-21T01:27:39.074813+00:00"
+    },
+    {
+      "mmsi": 352004564,
+      "name": "PONTUS HIGHWAY",
+      "lat": 39.15241666666667,
+      "lon": -76.41514333333333,
+      "speed": 13.2,
+      "course": 149.4,
+      "heading": 148,
+      "ship_type": null,
+      "timestamp": "2026-12-21T01:27:39.074867+00:00"
+    },
+    {
+      "mmsi": 369970480,
+      "name": "YP706",
+      "lat": 38.98413333333333,
+      "lon": -76.46736666666668,
+      "speed": 0,
+      "course": 192.1,
+      "heading": 511,
+      "ship_type": null,
+      "timestamp": "2026-12-21T01:27:41.427896+00:00"
+    },
+    {
+      "mmsi": 368015740,
+      "name": "PINNERS POINT",
+      "lat": 36.962824999999995,
+      "lon": -76.40871833333334,
+      "speed": 0,
+      "course": 291.4,
+      "heading": 207,
+      "ship_type": null,
+      "timestamp": "2026-12-21T01:27:43.044559+00:00"
     },
     {
       "mmsi": 369970478,
       "name": "YP704",
-      "lat": 38.98409,
-      "lon": -76.46744833333334,
+      "lat": 38.984048333333334,
+      "lon": -76.46746,
       "speed": 0,
-      "course": 214.2,
-      "heading": 8,
+      "course": 348.1,
+      "heading": 7,
       "ship_type": null,
-      "timestamp": "2026-12-20T22:21:43.895652+00:00"
+      "timestamp": "2026-12-21T01:27:44.487563+00:00"
     },
     {
       "mmsi": 367029960,
       "name": "CALUSA COAST",
-      "lat": 39.26014833333333,
-      "lon": -76.55355,
+      "lat": 39.26011166666667,
+      "lon": -76.55356333333334,
+      "speed": 0.1,
+      "course": 236.2,
+      "heading": 281,
+      "ship_type": null,
+      "timestamp": "2026-12-21T01:27:48.536837+00:00"
+    },
+    {
+      "mmsi": 367031390,
+      "name": "CAPTAIN HANK",
+      "lat": 38.913599999999995,
+      "lon": -76.40808333333332,
+      "speed": 8.6,
+      "course": 12.3,
+      "heading": 11,
+      "ship_type": null,
+      "timestamp": "2026-12-21T01:27:48.536886+00:00"
+    },
+    {
+      "mmsi": 368006020,
+      "name": "ROSEMARY MCALLISTER",
+      "lat": 36.93136833333333,
+      "lon": -76.33360333333333,
       "speed": 0,
-      "course": 6.3,
-      "heading": 280,
+      "course": 113.5,
+      "heading": 167,
       "ship_type": null,
-      "timestamp": "2026-12-20T22:21:49.547036+00:00"
+      "timestamp": "2026-12-21T01:27:49.862767+00:00"
     },
     {
-      "mmsi": 367097970,
-      "name": "CRYSTAL COAST",
-      "lat": 37.061659999999996,
-      "lon": -76.25698666666668,
-      "speed": 6.7,
-      "course": 194.5,
-      "heading": 511,
-      "ship_type": null,
-      "timestamp": "2026-12-20T22:21:51.571882+00:00"
-    },
-    {
-      "mmsi": 368235760,
-      "name": "JAN MORAN",
-      "lat": 36.95955,
-      "lon": -76.33659166666666,
-      "speed": 9.1,
-      "course": 183.7,
-      "heading": 183,
-      "ship_type": null,
-      "timestamp": "2026-12-20T22:21:52.111528+00:00"
-    },
-    {
-      "mmsi": 367686270,
-      "name": "STASINOS BOYS",
-      "lat": 36.924414999999996,
-      "lon": -76.32953,
+      "mmsi": 366904380,
+      "name": "COLONEL",
+      "lat": 36.923715,
+      "lon": -76.32982999999999,
       "speed": 0,
-      "course": 125.6,
-      "heading": 168,
+      "course": 284,
+      "heading": 167,
       "ship_type": null,
-      "timestamp": "2026-12-20T22:21:54.853906+00:00"
-    },
-    {
-      "mmsi": 367308110,
-      "name": "THE HUNTER",
-      "lat": 39.26837,
-      "lon": -76.58119666666667,
-      "speed": 0,
-      "course": 268.4,
-      "heading": 511,
-      "ship_type": null,
-      "timestamp": "2026-12-20T22:22:01.655477+00:00"
+      "timestamp": "2026-12-21T01:27:55.394779+00:00"
     }
   ]
 }
