@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-21T23:38:19.068394+00:00",
+  "collected_at": "2026-12-22T04:16:21.184773+00:00",
   "source": "AISstream.io",
   "region": "Baltimore / Chesapeake Bay",
   "bbox": [
@@ -12,84 +12,95 @@
       -75.8
     ]
   ],
-  "vessel_count": 7,
+  "vessel_count": 8,
   "vessels": [
+    {
+      "mmsi": 368358680,
+      "name": "ATLAS",
+      "lat": 36.961576666666666,
+      "lon": -76.407335,
+      "speed": 0.4,
+      "course": 164.5,
+      "heading": 222,
+      "ship_type": null,
+      "timestamp": "2026-12-22T04:15:58.947161+00:00"
+    },
+    {
+      "mmsi": 367523580,
+      "name": "MARK MORAN",
+      "lat": 39.24366666666666,
+      "lon": -76.54050000000001,
+      "speed": 3.9,
+      "course": 194.5,
+      "heading": 226,
+      "ship_type": null,
+      "timestamp": "2026-12-22T04:16:00.481477+00:00"
+    },
     {
       "mmsi": 338514578,
       "name": "KLASY LADY FB19",
-      "lat": 39.01426666666667,
+      "lat": 39.014289999999995,
       "lon": -76.40232999999999,
       "speed": 0,
       "course": 360,
       "heading": 511,
       "ship_type": null,
-      "timestamp": "2026-12-21T23:37:52.364416+00:00"
+      "timestamp": "2026-12-22T04:16:03.027650+00:00"
     },
     {
-      "mmsi": 367097970,
-      "name": "CRYSTAL COAST",
-      "lat": 36.88516833333333,
-      "lon": -76.33905833333333,
-      "speed": 0.1,
-      "course": 168.6,
+      "mmsi": 368453080,
+      "name": "PESCADERO PT",
+      "lat": 38.797153333333334,
+      "lon": -76.36841166666666,
+      "speed": 0,
+      "course": 327.2,
       "heading": 511,
       "ship_type": null,
-      "timestamp": "2026-12-21T23:37:57.795880+00:00"
+      "timestamp": "2026-12-22T04:16:03.156034+00:00"
     },
     {
-      "mmsi": 241300000,
-      "name": "CRYSTALIA",
-      "lat": 39.09549833333333,
-      "lon": -76.39400833333335,
-      "speed": 9.1,
-      "course": 179.3,
-      "heading": 178,
-      "ship_type": null,
-      "timestamp": "2026-12-21T23:38:04.073706+00:00"
-    },
-    {
-      "mmsi": 366946840,
-      "name": "MEAGHAN MARIE",
-      "lat": 39.21014666666667,
-      "lon": -76.48453500000001,
+      "mmsi": 366828620,
+      "name": "VICKI M MCALLISTER",
+      "lat": 39.268865,
+      "lon": -76.58091166666667,
       "speed": 0,
-      "course": 267.7,
-      "heading": 341,
+      "course": 311.2,
+      "heading": 511,
       "ship_type": null,
-      "timestamp": "2026-12-21T23:38:07.251885+00:00"
+      "timestamp": "2026-12-22T04:16:11.276843+00:00"
     },
     {
-      "mmsi": 477748600,
-      "name": "CHIPOLBROK STAR",
-      "lat": 38.68026333333333,
-      "lon": -76.42109833333333,
-      "speed": 14.2,
-      "course": 345.4,
-      "heading": 344,
+      "mmsi": 352871000,
+      "name": "MSC CANDICE",
+      "lat": 39.25084666666667,
+      "lon": -76.541765,
+      "speed": 0,
+      "course": 7.6,
+      "heading": 307,
       "ship_type": null,
-      "timestamp": "2026-12-21T23:38:07.251935+00:00"
+      "timestamp": "2026-12-22T04:16:12.750701+00:00"
     },
     {
-      "mmsi": 366939780,
-      "name": "JOHN JOSEPH",
-      "lat": 38.88518666666666,
-      "lon": -76.41840499999999,
-      "speed": 6.1,
-      "course": 0.2,
-      "heading": 5,
+      "mmsi": 366852680,
+      "name": "DAVID WINSLOW",
+      "lat": 38.7976,
+      "lon": -76.36866,
+      "speed": 0.5,
+      "course": 317.8,
+      "heading": 124,
       "ship_type": null,
-      "timestamp": "2026-12-21T23:38:11.250244+00:00"
+      "timestamp": "2026-12-22T04:16:19.176406+00:00"
     },
     {
-      "mmsi": 367483830,
-      "name": "LYNNE MORAN",
-      "lat": 39.23086833333333,
-      "lon": -76.549595,
-      "speed": 7.9,
-      "course": 10.3,
-      "heading": 8,
+      "mmsi": 367139510,
+      "name": "APRIL MORAN",
+      "lat": 39.24150833333333,
+      "lon": -76.54288333333334,
+      "speed": 3.7,
+      "course": 210.9,
+      "heading": 511,
       "ship_type": null,
-      "timestamp": "2026-12-21T23:38:14.060861+00:00"
+      "timestamp": "2026-12-22T04:16:20.023206+00:00"
     }
   ]
 }
