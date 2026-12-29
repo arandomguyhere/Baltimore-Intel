@@ -1,36 +1,36 @@
 {
-  "collected_at": "2026-12-29T08:19:09.069156+00:00",
+  "collected_at": "2026-12-29T16:41:45.267079+00:00",
   "source": "market_data",
   "note": "Simulated data - real API integration pending",
   "commodities": [
     {
       "name": "coal_mtf",
-      "price": 142.33,
-      "change_pct": -0.12,
+      "price": 143.11,
+      "change_pct": 0.43,
       "unit": "USD"
     },
     {
       "name": "lng_henry_hub",
-      "price": 3.3,
-      "change_pct": 1.7,
+      "price": 3.21,
+      "change_pct": -0.85,
       "unit": "USD"
     },
     {
       "name": "soybeans",
-      "price": 994.26,
-      "change_pct": -2.9,
+      "price": 1021.69,
+      "change_pct": -0.23,
       "unit": "USD"
     },
     {
       "name": "corn",
-      "price": 472.37,
-      "change_pct": -2.6,
+      "price": 490.7,
+      "change_pct": 1.17,
       "unit": "USD"
     },
     {
       "name": "auto_index",
-      "price": 47071.38,
-      "change_pct": -2.34,
+      "price": 48180.52,
+      "change_pct": -0.04,
       "unit": "USD"
     }
   ]
