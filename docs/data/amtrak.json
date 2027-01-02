@@ -1,117 +1,62 @@
 {
-  "collected_at": "2027-01-02T02:48:27.916035+00:00",
+  "collected_at": "2027-01-02T09:53:18.104638+00:00",
   "source": "amtraker.com",
-  "total_trains": 10,
+  "total_trains": 5,
   "trains": [
     {
-      "trainNum": "57",
-      "routeName": "Vermonter",
-      "lat": 39.298092139250855,
-      "lon": -76.65142279216705,
-      "heading": "S",
-      "velocity": 41.1865386962891,
-      "lastUpdate": "2027-01-01T21:47:10-05:00",
-      "nextStation": "Baltimore Airport",
-      "status": "Active"
-    },
-    {
-      "trainNum": "66",
+      "trainNum": "65",
       "routeName": "Northeast Regional",
-      "lat": 38.89866653881602,
-      "lon": -77.00507583203586,
-      "heading": "N",
-      "velocity": 0.00447387993335724,
-      "lastUpdate": "2027-01-01T21:44:40-05:00",
-      "nextStation": "Washington Union",
-      "status": "Active"
-    },
-    {
-      "trainNum": "90",
-      "routeName": "Palmetto",
-      "lat": 39.943458989957264,
-      "lon": -75.20524012559008,
-      "heading": "NE",
-      "velocity": 40.4058456420898,
-      "lastUpdate": "2027-01-01T21:47:10-05:00",
-      "nextStation": "Philadelphia 30th Street",
-      "status": "Active"
-    },
-    {
-      "trainNum": "107",
-      "routeName": "Vermonter",
-      "lat": 38.90544144324675,
-      "lon": -77.00334395991004,
-      "heading": "N",
-      "velocity": 0,
-      "lastUpdate": "2027-01-01T21:47:42-05:00",
-      "nextStation": "Washington Union",
-      "status": "Completed"
-    },
-    {
-      "trainNum": "124",
-      "routeName": "Northeast Regional",
-      "lat": 39.66722142678568,
-      "lon": -75.76241496772147,
-      "heading": "NE",
-      "velocity": 66.8905868530273,
-      "lastUpdate": "2027-01-01T21:47:10-05:00",
-      "nextStation": "Newark",
-      "status": "Active"
-    },
-    {
-      "trainNum": "128",
-      "routeName": "Northeast Regional",
-      "lat": 39.10252019916998,
-      "lon": -76.70109015467898,
-      "heading": "N",
-      "velocity": 78.6463394165039,
-      "lastUpdate": "2027-01-01T21:47:10-05:00",
-      "nextStation": "Baltimore Airport",
-      "status": "Active"
-    },
-    {
-      "trainNum": "165",
-      "routeName": "Northeast Regional",
-      "lat": 39.947262244247916,
-      "lon": -75.19037806111619,
+      "lat": 39.7169803539952,
+      "lon": -75.58962438928005,
       "heading": "SW",
-      "velocity": 31.5072994232178,
-      "lastUpdate": "2027-01-01T21:47:10-05:00",
-      "nextStation": "Wilmington",
-      "status": "Active"
-    },
-    {
-      "trainNum": "671",
-      "routeName": "Keystone",
-      "lat": 40.00389524913096,
-      "lon": -75.2555941492179,
-      "heading": "NW",
-      "velocity": 59.8538017272949,
-      "lastUpdate": "2027-01-01T21:47:10-05:00",
-      "nextStation": "Ardmore",
-      "status": "Active"
-    },
-    {
-      "trainNum": "2226",
-      "routeName": "Acela",
-      "lat": 39.98881193608598,
-      "lon": -75.17397485945014,
-      "heading": "NE",
-      "velocity": 68.5353698730469,
-      "lastUpdate": "2027-01-01T21:47:10-05:00",
-      "nextStation": "Newark Penn",
-      "status": "Active"
-    },
-    {
-      "trainNum": "2271",
-      "routeName": "Acela",
-      "lat": 39.6026576583535,
-      "lon": -75.88704879202363,
-      "heading": "W",
-      "velocity": 117.783836364746,
-      "lastUpdate": "2027-01-01T21:47:10-05:00",
+      "velocity": 80.7982711791992,
+      "lastUpdate": "2027-01-02T04:50:09-05:00",
       "nextStation": "Baltimore Penn",
       "status": "Active"
+    },
+    {
+      "trainNum": "150",
+      "routeName": "Northeast Regional",
+      "lat": 39.95680206539882,
+      "lon": -75.18325177743992,
+      "heading": "N",
+      "velocity": 0,
+      "lastUpdate": "2027-01-02T05:00:00-05:00",
+      "nextStation": "Philadelphia 30th Street",
+      "status": "Predeparture"
+    },
+    {
+      "trainNum": "151",
+      "routeName": "Northeast Regional",
+      "lat": 39.95680206539882,
+      "lon": -75.18325177743992,
+      "heading": "N",
+      "velocity": 0,
+      "lastUpdate": "2027-01-02T04:42:00-05:00",
+      "nextStation": "Philadelphia 30th Street",
+      "status": "Predeparture"
+    },
+    {
+      "trainNum": "160",
+      "routeName": "Northeast Regional",
+      "lat": 38.90137078736586,
+      "lon": -77.00495528516336,
+      "heading": "N",
+      "velocity": 0,
+      "lastUpdate": "2027-01-02T05:05:00-05:00",
+      "nextStation": "Washington Union",
+      "status": "Predeparture"
+    },
+    {
+      "trainNum": "2250",
+      "routeName": "Acela",
+      "lat": 38.90137078736586,
+      "lon": -77.00495528516336,
+      "heading": "N",
+      "velocity": 0,
+      "lastUpdate": "2027-01-02T04:33:00-05:00",
+      "nextStation": "Baltimore Airport",
+      "status": "Predeparture"
     }
   ]
 }
